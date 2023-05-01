@@ -81,6 +81,7 @@ List of commonly used words in English inherited from [bn.reactjs.org](https://g
 | encapsulate |
 | Enzyme | 
 | fragments |
+| full-stack |
 | HTML |
 | instance |
 | key |
