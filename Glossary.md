@@ -14,6 +14,7 @@ List of commonly used words in English inherited from [bn.reactjs.org](https://g
 ||Client | ক্লায়েন্ট |
 || Component | কম্পোনেন্ট |
 || Container | কন্টেইনার |
+|| Command | কমান্ড |
 | **D** |
 || Define | নির্ধারণ |
 | **E** |
@@ -27,12 +28,14 @@ List of commonly used words in English inherited from [bn.reactjs.org](https://g
 | **H** |
 | **I** |
 ||Index | ? |
+|| Install | ইন্সটল |
 | **J** |
 || Javascript| জাভাস্ক্রিপ্ট |
 | **K** |
 | **L** |
 | **M** |
 ||Method|মেথড|
+|| Maintenance | রক্ষণাবেক্ষণ | 
 | **N** |
 ||Nested | ? |
 || Note | বিঃদ্রঃ |
@@ -84,6 +87,7 @@ List of commonly used words in English inherited from [bn.reactjs.org](https://g
 | package | 
 | portal |
 | props |
+| Production grade |
 | ref |
 | React | 
 | React Native |
