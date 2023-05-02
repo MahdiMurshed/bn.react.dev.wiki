@@ -3,7 +3,7 @@ List of commonly used words in English inherited from [bn.reactjs.org](https://g
 |Letter|English | Bangla |
 |-----| ----- | -----|
 | **A** |
-|| Access | প্রবেশ |
+|| Access | এক্সেস |
 || Algorithm | এলগরিদম |
 || App | অ্যাপ |
 || Assert | যাচাই | 
@@ -60,7 +60,6 @@ List of commonly used words in English inherited from [bn.reactjs.org](https://g
 ||Siblings| ? |
 || Snapshot | স্ন্যাপশট |
 || Set | সেট |
-|| Access | এক্সেস |
 | **T** |
 || Tips | পরামর্শ |
 || Try it on CodePen | CodePen এ চালিয়ে দেখুন |
